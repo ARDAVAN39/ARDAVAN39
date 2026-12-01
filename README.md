@@ -23,8 +23,8 @@ and keep my hands on the full stack.
 | [docuextract](https://github.com/ARDAVAN39/docuextract) | Turns PDFs and scans into structured JSON with OCR and a local LLM | Java 21, Spring Boot, PostgreSQL, Tesseract, Ollama |
 | [orderflow](https://github.com/ARDAVAN39/orderflow) | Event-driven order service with idempotent Kafka consumers and a native image | Java 21, Quarkus, MongoDB, Kafka, GraalVM |
 | [jobtrack](https://github.com/ARDAVAN39/jobtrack) | Full-stack job application tracker with JWT authentication | Spring Boot, Spring Security, MySQL, React, TypeScript |
+| [shipyard](https://github.com/ARDAVAN39/shipyard) | Jenkins pipeline that scans and blue-green deploys to Azure Container Apps | Jenkins, Azure, Bicep, Docker, Trivy |
 
-More on the way.
 
 ## Get in touch
 
